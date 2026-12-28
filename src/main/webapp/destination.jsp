@@ -11,6 +11,8 @@ switch (place == null ? "" : place) {
   case "Jaipur": description = "Explore Rajasthan's Pink City, royal palaces, historic forts and traditional markets."; image = "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=1200&q=85"; cost = "2200"; break;
   case "Kerala": description = "Experience peaceful backwaters, lush green landscapes, hill stations and local cuisine."; image = "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=85"; cost = "2800"; break;
   case "Singapore": country = "Singapore"; description = "See the futuristic skyline, beautiful gardens, waterfront attractions and vibrant food districts."; image = "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=1200&q=85"; cost = "7500"; break;
+  case "Back Bhaiiii": description = "A fun sample getaway with scenic landscapes, open roads and plenty of photo stops."; image = "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85"; cost = "2500"; break;
+  case "Venu Bhaii": description = "A peaceful sample escape with beautiful mountain scenery and a relaxing atmosphere."; image = "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=85"; cost = "3000"; break;
   default: place = null;
 }
 %>
