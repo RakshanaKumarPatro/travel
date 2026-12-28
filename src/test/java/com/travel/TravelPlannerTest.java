@@ -8,13 +8,19 @@ class TravelPlannerTest {
     private final TravelPlanner planner = new TravelPlanner();
 
     @Test
-    void shouldListFiveDestinations() {
-        assertEquals(5, planner.getDestinations().size());
+    void shouldListSevenDestinations() {
+        assertEquals(7, planner.getDestinations().size());
     }
 
     @Test
     void shouldFindDestinationWithoutCaseSensitivity() {
         assertEquals("Goa", planner.findDestination("goa").getName());
+    }
+
+    @Test
+    void shouldFindTheTwoNewSampleDestinations() {
+        assertEquals("Back Bhaiiii", planner.findDestination("back bhaiiii").getName());
+        assertEquals("Venu Bhaii", planner.findDestination("venu bhaii").getName());
     }
 
     @Test
@@ -25,6 +31,12 @@ class TravelPlannerTest {
     @Test
     void shouldCalculateTripCost() {
         assertEquals(7500, planner.calculateTripCost("Goa", 3));
+    }
+
+    @Test
+    void shouldCalculateCostForNewDestinations() {
+        assertEquals(5000, planner.calculateTripCost("Back Bhaiiii", 2));
+        assertEquals(9000, planner.calculateTripCost("Venu Bhaii", 3));
     }
 
     @Test
