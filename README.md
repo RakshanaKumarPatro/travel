@@ -5,14 +5,14 @@ A beginner-friendly Java web application for exploring sample destinations and e
 ## Features
 
 - Home page with popular destination cards.
-- Destinations page with five places: Goa, Manali, Jaipur, Kerala and Singapore.
-- Individual destination detail pages with images and sample daily budgets.
+- Destinations page with seven places: Goa, Manali, Jaipur, Kerala, Singapore, Back Bhaiiii and Venu Bhaii.
+- Individual destination detail pages with cover photos and sample daily budgets.
 - Dark/light theme toggle; the selected theme is saved in browser local storage.
 - Trip cost calculator with input validation.
 - Responsive layout for desktop and mobile.
 - JUnit 5 unit tests.
 
-> Destination descriptions, images and daily costs are for this learning project. Prices are not live travel quotes.
+> Destination descriptions, images and daily costs are for this learning project. Prices are not live travel quotes. Back Bhaiiii and Venu Bhaii are fun sample destination labels.
 
 ## Technologies
 
