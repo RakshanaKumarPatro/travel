@@ -13,6 +13,8 @@ public class TravelPlanner {
         destinations.add(new Destination("Jaipur", "India", 2200));
         destinations.add(new Destination("Kerala", "India", 2800));
         destinations.add(new Destination("Singapore", "Singapore", 7500));
+        destinations.add(new Destination("Back Bhaiiii", "India", 2500));
+        destinations.add(new Destination("Venu Bhaii", "India", 3000));
     }
 
     public List<Destination> getDestinations() {
