@@ -96,3 +96,57 @@ input,select { width:100%; padding:12px 13px; border:1px solid var(--border); bo
   .offer-copy { padding-right:76px; }
   .offer-copy h2 { font-size:30px; }
 }
+
+
+/* Site-wide Rakshan watermark and small usability upgrades */
+body::after {
+  content: "RAKSHAN";
+  position: fixed;
+  z-index: 9000;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-28deg);
+  color: var(--text);
+  opacity: .045;
+  font-size: clamp(64px, 13vw, 170px);
+  font-weight: 900;
+  letter-spacing: .16em;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+}
+.destination-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 0 0 22px;
+  flex-wrap: wrap;
+}
+.destination-tools input { max-width: 440px; background: var(--surface); }
+.destination-count { color: var(--muted); font-size: 14px; font-weight: 700; }
+.back-to-top {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 10001;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: white;
+  background: var(--primary);
+  box-shadow: var(--shadow);
+  font-size: 23px;
+  font-weight: 800;
+  opacity: .92;
+}
+.back-to-top:hover { transform: translateY(-3px); }
+@media(max-width:720px) {
+  .destination-tools { align-items: stretch; flex-direction: column; }
+  .destination-tools input { max-width: none; }
+  body::after { font-size: 15vw; }
+}
