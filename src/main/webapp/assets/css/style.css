@@ -64,3 +64,35 @@ input,select { width:100%; padding:12px 13px; border:1px solid var(--border); bo
   .detail-image { height:260px; }
   .section-heading { align-items:flex-start; flex-direction:column; }
 }
+
+
+/* First booking promotional highlight */
+.first-booking-offer { padding:34px 0; background:var(--bg); }
+.offer-inner { position:relative; isolation:isolate; overflow:hidden; width:min(1160px,90%); min-height:270px; margin:0 auto; padding:38px clamp(24px,5vw,58px); display:flex; align-items:center; justify-content:space-between; gap:28px; border:1px solid rgba(255,255,255,.18); border-radius:24px; color:#fff; background:radial-gradient(circle at 85% 15%,rgba(255,214,102,.28),transparent 28%),linear-gradient(115deg,#111b3d 0%,#4932a8 52%,#d84c8b 100%); box-shadow:0 20px 50px rgba(56,39,120,.22); }
+.offer-inner::before,.offer-inner::after { content:""; position:absolute; z-index:-1; border:1px solid rgba(255,255,255,.14); border-radius:50%; }
+.offer-inner::before { width:300px; height:300px; right:90px; top:-190px; }
+.offer-inner::after { width:220px; height:220px; right:-65px; bottom:-155px; }
+.offer-copy { max-width:690px; }
+.offer-eyebrow { display:inline-block; margin-bottom:12px; color:#ffe49a; font-size:11px; font-weight:900; letter-spacing:2px; }
+.offer-copy h2 { margin:0 0 12px; max-width:680px; font-size:clamp(28px,4.2vw,46px); line-height:1.12; letter-spacing:-1.2px; }
+.offer-copy h2 span { display:inline-block; color:#ffe27b; text-shadow:0 3px 20px rgba(255,226,123,.22); }
+.offer-copy p { max-width:590px; margin:0 0 20px; color:#f0eaff; font-size:16px; line-height:1.65; }
+.offer-copy p strong { color:#fff; font-weight:800; }
+.offer-cta { display:inline-flex; align-items:center; gap:12px; padding:12px 19px; border-radius:10px; color:#271b56; background:#ffe27b; font-weight:900; box-shadow:0 8px 20px rgba(0,0,0,.16); transition:transform .2s,filter .2s; }
+.offer-cta:hover { transform:translateY(-2px); filter:brightness(1.05); }
+.offer-cta span { font-size:20px; line-height:1; }
+.offer-note { display:block; margin-top:13px; color:rgba(255,255,255,.72); font-size:11px; }
+.offer-stamp { flex:0 0 174px; width:174px; height:174px; display:flex; flex-direction:column; align-items:center; justify-content:center; border:2px dashed rgba(255,255,255,.8); border-radius:50%; background:rgba(255,255,255,.1); box-shadow:0 0 0 9px rgba(255,255,255,.06),0 12px 32px rgba(0,0,0,.16); transform:rotate(8deg); text-align:center; }
+.offer-stamp span { font-size:10px; font-weight:900; letter-spacing:2px; }
+.offer-stamp strong { color:#ffe27b; font-size:48px; line-height:1.05; letter-spacing:-2px; }
+.offer-stamp em { color:#fff; font-size:17px; font-style:normal; font-weight:900; letter-spacing:4px; }
+@media(max-width:650px) {
+  .first-booking-offer { padding:22px 0; }
+  .offer-inner { flex-direction:column; align-items:flex-start; padding:28px 24px; }
+  .offer-stamp { position:absolute; width:104px; height:104px; right:18px; top:18px; opacity:.92; }
+  .offer-stamp span { font-size:7px; letter-spacing:1px; }
+  .offer-stamp strong { font-size:29px; }
+  .offer-stamp em { font-size:11px; letter-spacing:2px; }
+  .offer-copy { padding-right:76px; }
+  .offer-copy h2 { font-size:30px; }
+}
