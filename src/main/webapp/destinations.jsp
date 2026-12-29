@@ -1,5 +1,5 @@
 <%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Destinations | Travel Planner</title><link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/style.css"><script defer src="${pageContext.request.contextPath}/assets/js/theme.js"></script></head>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Destinations | Travel Planner</title><link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/style.css?v=20261230-rakshan-v2"><script defer src="${pageContext.request.contextPath}/assets/js/theme.js?v=20261230-rakshan-v2"></script></head>
 <body><nav class="navbar"><a class="brand" href="index.jsp">✈ Travel Planner</a><div class="nav-links"><a href="index.jsp">Home</a><a class="active" href="destinations.jsp">Destinations</a><a href="about.jsp">About</a><button class="theme-toggle" data-theme-toggle type="button">🌙 Dark mode</button></div></nav>
 <header class="hero"><div class="container"><h1>Find a place you'll love.</h1><p>Browse our sample destinations. Select any card to see more details and calculate an estimated trip budget.</p></div></header>
 <main class="section container"><div class="section-heading"><div><h2>All destinations</h2><p>Seven places to start exploring.</p></div></div>
@@ -36,4 +36,4 @@
     search.addEventListener("input", filterCards);
   })();
 </script>
-<footer class="footer">Travel Planner · Explore more, plan better.</footer></body></html>
+<footer class="footer">Travel Planner · Explore more, plan better · Built by Rakshan</footer></body></html>
