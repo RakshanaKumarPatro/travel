@@ -22,6 +22,18 @@
     <div class="hero-actions"><a class="btn btn-light" href="destinations.jsp">Explore destinations</a><a class="btn" href="#planner">Plan a trip</a></div>
   </div>
 </header>
+<section class="first-booking-offer" aria-label="First booking special offer">
+  <div class="offer-inner">
+    <div class="offer-copy">
+      <span class="offer-eyebrow">✦ A LITTLE SOMETHING FOR YOUR FIRST TRIP</span>
+      <h2>Your first adventure comes with <span>50% OFF</span></h2>
+      <p>Make that dream getaway happen. Enjoy an exclusive <strong>50% discount on your first booking</strong> with Travel Planner.</p>
+      <a class="offer-cta" href="destinations.jsp">Explore destinations <span aria-hidden="true">→</span></a>
+      <small class="offer-note">First booking offer · Sample promotion for this demo project</small>
+    </div>
+    <div class="offer-stamp" aria-hidden="true"><span>YOUR FIRST</span><strong>50%</strong><span>ADVENTURE</span><em>OFF</em></div>
+  </div>
+</section>
 <main>
   <section class="section container">
     <div class="section-heading"><div><h2>Popular destinations</h2><p>Pick a place to view its details and plan your trip.</p></div><a class="price" href="destinations.jsp">View all destinations →</a></div>
