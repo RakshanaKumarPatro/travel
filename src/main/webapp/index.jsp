@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Travel Planner | Discover your next trip</title>
-  <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/style.css?v=20261230">
-  <script defer src="${pageContext.request.contextPath}/assets/js/theme.js"></script>
+  <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/style.css?v=20261230-rakshan-v2">
+  <script defer src="${pageContext.request.contextPath}/assets/js/theme.js?v=20261230-rakshan-v2"></script>
 </head>
 <body>
 <nav class="navbar">
@@ -59,5 +59,5 @@
     </div>
   </section>
 </main>
-<footer class="footer">Built with Java, JSP, Maven and Tomcat 9 · DevOps learning project</footer>
+<footer class="footer">Built by Rakshan · Java, JSP, Maven and Tomcat 9</footer>
 </body></html>
