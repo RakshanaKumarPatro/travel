@@ -107,11 +107,12 @@ body::after {
   left: 50%;
   transform: translate(-50%, -50%) rotate(-28deg);
   color: var(--text);
-  opacity: .045;
-  font-size: clamp(64px, 13vw, 170px);
+  opacity: .12;
+  font-size: clamp(76px, 16vw, 210px);
   font-weight: 900;
-  letter-spacing: .16em;
+  letter-spacing: .18em;
   white-space: nowrap;
+  text-shadow: 0 2px 18px rgba(100, 116, 139, .12);
   pointer-events: none;
   user-select: none;
 }
